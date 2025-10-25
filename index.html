@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Assignment 6</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <h1>Assignment 6</h1>
+      <p>Student: <span id="studentName">Magzhan</span> • Group: <span id="studentGroup">MT 2404</span></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- PART 1 -->
+    <section class="card" id="p1">
+      <h2>Part 1 — Introduction to JavaScript</h2>
+
+      <div class="row">
+        <div class="col">
+          <h3>Task 0 — First Script</h3>
+          <p>Click the button to show an alert. Open DevTools to see logs.</p>
+          <button id="helloBtn">Show Alert</button>
+        </div>
+        <div class="col">
+          <h3>Task 1 — Variables & Operators</h3>
+          <p>Run demo to print values.</p>
+          <button id="runDemo">Run Demo</button>
+          <pre id="demoOut" class="out"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 2 -->
+    <section class="card" id="p2">
+      <h2>Part 2 — DOM Manipulation</h2>
+
+      <div class="row">
+        <div class="col">
+          <h3>Task 2 — Change Text Content</h3>
+          <p id="targetText">Original paragraph text.</p>
+          <button id="changeText">Change Text</button>
+        </div>
+        <div class="col">
+          <h3>Task 3 — Change Styles</h3>
+          <div id="box" class="box"><span>Style target</span></div>
+          <div class="btns">
+            <button data-action="bg">Toggle Background</button>
+            <button data-action="fs">Toggle Font Size</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <h3>Task 4 — Create/Remove Elements</h3>
+          <ul id="items" class="list">
+            <li>Item 1</li><li>Item 2</li>
+          </ul>
+          <div class="btns">
+            <button id="addItem">Add Item</button>
+            <button id="removeItem">Remove Last</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 3 -->
+    <section class="card" id="p3">
+      <h2>Part 3 — Events</h2>
+
+      <div class="row">
+        <div class="col">
+          <h3>Task 5 — Mouse Events</h3>
+          <div id="hover" class="hover" title="Hover me"></div>
+          <small class="muted">Hover in → green; hover out → blue</small>
+        </div>
+        <div class="col">
+          <h3>Task 6 — Keyboard Events</h3>
+          <input id="typeHere" type="text" placeholder="Type..." />
+          <p>Live: <strong id="liveText">(empty)</strong></p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <h3>Task 7 — Simple Form Validation (optional)</h3>
+          <form id="frm" novalidate>
+            <label>Name <input name="name" id="fName" type="text"/></label>
+            <small class="err" id="eName"></small>
+            <label>Email <input name="email" id="fEmail" type="email"/></label>
+            <small class="err" id="eEmail"></small>
+            <label>Password <input name="pass" id="fPass" type="password"/></label>
+            <small class="err" id="ePass"></small>
+            <button type="submit">Submit</button>
+            <p id="fStatus" class="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 4 -->
+    <section class="card" id="p4">
+      <h2>Part 4 — Mini Project: To‑Do</h2>
+      <div class="todo">
+        <div class="controls">
+          <input id="newTask" type="text" placeholder="New task..."/>
+          <button id="addTask">Add</button>
+        </div>
+        <ul id="tasks" class="list"></ul>
+        <small class="muted">Click task to toggle complete • Press Enter to add • ✖ to delete</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>© 2025 AITU • Magzhan Mukhambet</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
